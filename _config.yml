@@ -232,6 +232,9 @@ collections:
   cheatsheets:
     output: true
     permalink: /:collection/:path/
+  playground:
+    output: true
+    permalink: /:collection/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -293,6 +296,15 @@ defaults:
   - scope:
       path: ""
       type: cheatsheets
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comment: true
+  # _playground
+  - scope:
+      path: ""
+      type: playground
     values:
       layout: single
       author_profile: true

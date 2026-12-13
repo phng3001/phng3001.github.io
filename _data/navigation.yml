@@ -24,7 +24,7 @@ main:
   #   url: /year-archive/
 
   - title: "CV"
-    url: /files/Resume_Nguyen-Phuong_PHAM_20250909.pdf
+    url: /files/Resume_Nguyen-Phuong_PHAM_20261212.pdf
     
   # - title: "CV"
   #   url: /cv/
@@ -37,6 +37,9 @@ main:
 
   - title: "Cheatsheets"
     url: /cheatsheets/
+
+  - title: "Playground"
+    url: /playground/
     
-  - title: "Guide"
-    url: /markdown/
+  # - title: "Guide"
+  #  url: /markdown/
