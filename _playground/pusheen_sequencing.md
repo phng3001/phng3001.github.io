@@ -1,6 +1,6 @@
 ---
 title:  "Pusheen's DNA sequencing run"
-# excerpt: "Pusheen runs to build DNA sequences"
+excerpt: "A game where Pusheen runs to build DNA sequences"
 collection: playground
 ---
 
