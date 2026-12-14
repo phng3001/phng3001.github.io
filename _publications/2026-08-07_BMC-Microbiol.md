@@ -6,7 +6,7 @@ permalink: /publication/2026-08-07_BMC-Microbiol
 excerpt: This study investigated co- and cross-resistance among five antimicrobial peptides in <i>Listeria monocytogenes</i>, finding that while all peptides demonstrated strong anti-listerial activity, and resistance could develop between certain peptides with similar structural or functional properties. Genomic and metabolic analyses revealed distinct mutations and pathway alterations associated with resistance, highlighting the importance of understanding these mechanisms when developing peptide-based alternatives to conventional antibiotics.
 date: 2026-08-07
 venue: BMC Microbiology
-paperurl: https://www.mdpi.com/1422-0067/26/10/4657
+paperurl: https://link.springer.com/article/10.1186/s12866-026-05467-w
 citation: Fliss, O., Guay, L. D., Pham, N. P., Leprohon, P., Guerbaa, R., Ouellette, M., Fava, N., Pagotto, F., Biron, E., & Fliss, I. (2026). &quot;Microbiological and genomic approaches to study and characterize co-and cross-resistance to antimicrobial peptides in <i>Listeria monocytogenes</i> ATCC 19,111 variants&quot;. <i>BMC microbiology</i>.
 ---
 
