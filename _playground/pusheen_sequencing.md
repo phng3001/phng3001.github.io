@@ -1,5 +1,5 @@
 ---
-title:  "Pusheen's DNA sequencing run"
+title:  "Pusheen's DNA Sequencing Run"
 excerpt: "A game where Pusheen the cat runs to build DNA sequences"
 collection: playground
 ---
